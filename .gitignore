@@ -1,0 +1,55 @@
+
+# Arquivos de build e compilação
+# Diretório onde o Maven coloca os arquivos compilados e pacotes finais
+target/
+
+# Arquivos temporários de compilação Java
+*.class
+
+# Pacotes gerados
+*.jar
+*.war
+*.ear
+
+
+# Logs e arquivos temporários
+# do Spring Boot ou do sistema
+*.log
+spring.log
+spring.log.*
+
+# Arquivos temporários de sistema operacional
+.DS_Store       # Mac OS
+Thumbs.db       # Windows
+Desktop.ini     # Windows
+
+
+# Maven
+# Arquivos de backup e propriedades gerados pelo Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+
+# VS Code
+.vscode/      # Configurações do VS Code específicas da máquina
+
+
+# IntelliJ IDEA 
+*.iml           # Arquivo de módulo do IntelliJ
+*.ipr           # Arquivo de projeto do IntelliJ
+*.iws           # Arquivo de workspace do IntelliJ
+.idea/          # Pasta de configuração do IntelliJ
+out/            # Diretório de saída do IntelliJ
+
+
+# Arquivos do BlueJ (IDE de estudo)
+*.ctxt
+
+# Diretórios temporários de ferramentas Java Mobile
+.mtj.tmp/
